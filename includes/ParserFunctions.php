@@ -32,6 +32,7 @@ class ParserFunctions {
 	private static ?ExprParser $mExprParser = null;
 	/** @var array[][][][] */
 	private static array $mTimeCache = [];
+	/** @var WeakMap<Parser,int>|null */
 	private static ?WeakMap $timeCharsLimits = null;
 
 	/** ~10 seconds */
@@ -57,10 +58,7 @@ class ParserFunctions {
 
 	// Limit the length of the format string (per parser)
 	public static function getLimit( Parser $parser ): int {
-		return (
-			self::$timeCharsLimits !== null &&
-			self::$timeCharsLimits->offsetExists( $parser )
-		) ? self::$timeCharsLimits->offsetGet( $parser ) : 0;
+		return self::$timeCharsLimits[$parser] ?? 0;
 	}
 
 	public static function incrLimit( Parser $parser, int $amt ): bool {
@@ -68,7 +66,7 @@ class ParserFunctions {
 		if ( self::$timeCharsLimits === null ) {
 			self::$timeCharsLimits = new WeakMap;
 		}
-		self::$timeCharsLimits->offsetSet( $parser, $newValue );
+		self::$timeCharsLimits[$parser] = $newValue;
 		return $newValue > self::MAX_TIME_CHARS;
 	}
 
