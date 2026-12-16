@@ -677,7 +677,12 @@ class ExprParser {
 				}
 				$right = array_pop( $stack );
 				$left = array_pop( $stack );
-				$result = pow( $left, $right );
+				if ( !$left && $right < 0 ) {
+					// T448237: Emulate old PHP versions, even if it's mathematically undefined
+					$result = 'INF';
+				} else {
+					$result = pow( $left, $right );
+				}
 				$stack[] = $result;
 				break;
 			case self::EXPR_SQRT:

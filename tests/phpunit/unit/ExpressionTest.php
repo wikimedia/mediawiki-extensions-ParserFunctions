@@ -87,6 +87,8 @@ class ExpressionTest extends MediaWikiUnitTestCase {
 			[ 'sin 1e400', 'NAN' ],
 			[ '1/(1e400*0)', 'NAN' ],
 			[ '1 fmod (1e400*0)', 'NAN' ],
+			[ '0^-1', 'INF' ],
+			[ '0^0', '1' ],
 
 			// NAN in boolean logic
 			[ 'not (1e400*0)', '0' ],
