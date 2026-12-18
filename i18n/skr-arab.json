@@ -5,9 +5,9 @@
 			"Tauqeerkhansurani"
 		]
 	},
-	"pfunc_desc": "{{GENDER:$1|{{GENDER:$2|شکریہ ادا کیتا}}}}",
+	"pfunc_desc": "منطقی فنکشن نال پارسر ودھاوݨا",
 	"pfunc_time_error": "غلطی: ویلہ ٹھیک کائنی ۔",
-	"pfunc_time_too_long": "شکریہ عمل ناکام تھیا (غلطی کوڈ: $1)۔ مہربانی کر تے ولا کوشش کرو۔",
+	"pfunc_time_too_long": "غلطی: ٻہوں زیادہ #time کالاں۔",
 	"pfunc_time_too_big": "غلطی: #time صرف 9999 تائیں سالاں کوں سپورٹ کریندے۔",
 	"pfunc_time_too_small": "غلطی: #time صرف 0 توں سالاں کوں سپورٹ کریندے۔",
 	"pfunc_timef_bad_format": "غلطی: #timef کیتے غلط فارمیٹ",
