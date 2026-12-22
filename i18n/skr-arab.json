@@ -1,13 +1,30 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"pfunc_desc": "منطقی فنکشن نال پارسر ودھاوݨا",
 	"pfunc_time_error": "غلطی: ویلہ ٹھیک کائنی ۔",
+	"pfunc_time_too_long": "غلطی: ٻہوں زیادہ #time کالاں۔",
+	"pfunc_time_too_big": "غلطی: #time صرف 9999 تائیں سالاں کوں سپورٹ کریندے۔",
+	"pfunc_time_too_small": "غلطی: #time صرف 0 توں سالاں کوں سپورٹ کریندے۔",
+	"pfunc_timef_bad_format": "غلطی: #timef کیتے غلط فارمیٹ",
+	"pfunc_rel2abs_invalid_depth": "غلطی: راستے وچ غلط گہرائی: \"$1\" (روٹ نوڈ توں اتے آلا نوڈ تائیں رسائی دی کوشش کیتی ڳئی)۔",
+	"pfunc_expr_stack_exhausted": "اظہار دی غلطی: سٹیک ختم تھی ڳیا۔",
+	"pfunc_expr_unexpected_number": "اظہار دی غلطی: غیر متوقع عدد۔",
+	"pfunc_expr_preg_match_failure": "اظہار دی غلطی: غیر متوقع preg_match ناکامی۔",
 	"pfunc_expr_unrecognised_word": "لکھݨ غلطی: \"$1\" ان سون٘ہاں لفظ",
 	"pfunc_expr_unexpected_operator": "لکھت غلطی:اچانک $1 اوپریٹر",
 	"pfunc_expr_missing_operand": "لکھن غلطی: $1 کیتے اوپرینڈ کائنی۔",
+	"pfunc_expr_unexpected_closing_bracket": "اظہار دی غلطی: غیر متوقع بند تھیوݨ آلی بریکٹ۔",
 	"pfunc_expr_unrecognised_punctuation": "لکھݨ غلطی: \"$1\" نشان دی سنڄاݨ نی تھیدی پئی",
-	"pfunc_expr_division_by_zero": "صفر نال تقسیم۔"
+	"pfunc_expr_unclosed_bracket": "اظہار دی غلطی: بند نہ تھئی ہوئی بریکٹ۔",
+	"pfunc_expr_division_by_zero": "صفر نال تقسیم۔",
+	"pfunc_expr_invalid_argument": "$1 کیتے غلط دلیل: -1 توں گھٹ یا 1 توں زیادہ۔",
+	"pfunc_expr_invalid_argument_ln": "ln کیتے غلط دلیل: 0 توں گھٹ یا برابر۔",
+	"pfunc_expr_unknown_error": "اظہار دی غلطی: نامعلوم غلطی ($1)۔",
+	"pfunc_expr_not_a_number": "$1 وچ: نتیجہ عدد کائنی۔",
+	"pfunc_string_too_long": "غلطی: سٹرنگ $1 حروف دی حد توں ودھ ڳئی ہے۔"
 }
